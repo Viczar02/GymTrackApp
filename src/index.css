@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+}
+
+/* Base Styles */
+body {
+  font-family: var(--font-sans);
+  @apply antialiased bg-slate-900 text-slate-100;
+}
+
+/* Utilities */
+.glass {
+  @apply bg-white/10 backdrop-blur-lg border border-white/10;
+}
+
+.glass-card {
+  @apply bg-slate-800/50 backdrop-blur-md border border-slate-700/50 shadow-xl;
+}
